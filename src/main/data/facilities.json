@@ -6928,6 +6928,16 @@
     "description": "RESTART PRODUCTIONS"
   },
   {
+    "code": "RQM",
+    "contact": {
+      "address": "3900 W Alameda, Suite 600, Burbank, CA 91505, USA",
+      "email": "justin.miller@requiemcreative.com",
+      "name": "Justin Miller"
+    },
+    "description": "Requiem",
+    "url": "https://www.requiemcreative.com/"
+  },
+  {
     "code": "RR",
     "description": "RIF///RAF CREATIVE"
   },
