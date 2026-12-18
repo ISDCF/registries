@@ -1282,6 +1282,16 @@
     "url": "https://sites.google.com/conformitypost.com/contact/home"
   },
   {
+    "code": "CFPS",
+    "contact": {
+      "address": "ZA Travu, 20240 Ventiseri, France",
+      "email": "contact@corsicafps.com",
+      "name": "Jean-Michel Martinetti"
+    },
+    "description": "Corsica FPS",
+    "url": "https://www.corsicafps.com"
+  },
+  {
     "code": "CFS",
     "description": "COMMERCIAL FILMS SIAM CO. LTD."
   },
