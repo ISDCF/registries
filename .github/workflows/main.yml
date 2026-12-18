@@ -1,6 +1,6 @@
 name: validate
 
-on: [push, pull_request, pull_request_target, workflow_dispatch]
+on: [push, pull_request, workflow_dispatch]
 
 jobs:
   build:
