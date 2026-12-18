@@ -2230,6 +2230,16 @@
     "description": "Department of Post"
   },
   {
+    "code": "DEPF",
+    "contact": {
+      "address": "Bavariafilmplatz 3, 82031 Grünwald, Germany",
+      "email": "info@department-f.de",
+      "name": "Dario Möller"
+    },
+    "description": "Department F GmbH",
+    "url": "https://department-f.de"
+  },
+  {
     "code": "DEX",
     "description": "DEXTER THE EYE"
   },
