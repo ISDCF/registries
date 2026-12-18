@@ -913,6 +913,16 @@
     "description": "BITSMITH MEDIA SERVICES"
   },
   {
+    "code": "BMSS",
+    "contact": {
+      "address": "4114 N Kedvale Ave, Unit 1W, Chicago, IL 60641, USA",
+      "email": "admin@bms.studio",
+      "name": "Luisa Bott"
+    },
+    "description": "Big Monster Studio",
+    "url": "https://bms.studio"
+  },
+  {
     "code": "BMV",
     "description": "BLUE MARBLE VIDEO"
   },
