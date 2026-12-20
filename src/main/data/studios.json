@@ -4877,6 +4877,16 @@
     "url": "https://vvsfilms.com/"
   },
   {
+    "code": "VWS",
+    "contact": {
+      "address": "Gutenbergstrasse 10a, 3011 Bern, Switzerland",
+      "email": "info@videowerkstatt.ch",
+      "name": "Rebecca Siegfried"
+    },
+    "description": "Videowerkstatt GmbH",
+    "url": "https://videowerkstatt.ch"
+  },
+  {
     "code": "WAG",
     "contact": {
       "address": "120 Emily Dr., Lilburn, GA 30047, USA",
@@ -5089,15 +5099,5 @@
     "code": "ZW",
     "description": "AlaZWorks",
     "url": "http://www.alazworks.com/"
-  },
-  {
-    "code": "VWS",
-    "contact": {
-      "address": "Gutenbergstrasse 10a, 3011 Bern, Switzerland",
-      "email": "info@videowerkstatt.ch",
-      "name": "Rebecca Siegfried"
-    },
-    "description": "Videowerkstatt GmbH",
-    "url": "https://videowerkstatt.ch"
   }
 ]
