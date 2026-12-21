@@ -3610,6 +3610,16 @@
     "url": "https://primefocus.com"
   },
   {
+    "code": "PGP",
+    "contact": {
+      "address": "1i Rue André Maurois",
+      "email": "contact@pigouilleprod.com",
+      "name": "Hugues Guéguen"
+    },
+    "description": "Pigouille Prod",
+    "url": "https://www.pigouilleprod.com"
+  },
+  {
     "code": "PICH",
     "description": "PICTUREHOUSE"
   },
