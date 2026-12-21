@@ -8,6 +8,11 @@
     "description": "Ten Cent"
   },
   {
+    "code": "10LX",
+    "description": "10LUX Pictures",
+    "url": "https://www.10lux.pictures"
+  },
+  {
     "code": "118",
     "description": "1185 Films Ltd"
   },
@@ -152,6 +157,11 @@
     "url": "https://www.facebook.com/CU4TROTR3S"
   },
   {
+    "code": "621",
+    "description": "AP621 Digital Authoring Solutions",
+    "url": "https://www.ap621.pl"
+  },
+  {
     "code": "6BP",
     "description": "BONS-PLANS",
     "url": "https://www.bons-plans.co"
@@ -229,6 +239,11 @@
       "PHA"
     ],
     "url": "https://arrimedia.de"
+  },
+  {
+    "code": "ADDA",
+    "description": "Audio Design Digital Art",
+    "url": "https://audiodesign.ro"
   },
   {
     "code": "ADE",
@@ -478,6 +493,16 @@
     "description": "ANDROMEDA FILM"
   },
   {
+    "code": "ANF",
+    "contact": {
+      "address": "8939 Jefferson Hwy Apt 1606, Baton Rouge, LA 70809, USA",
+      "email": "jmstelly@anatomicafilms.com",
+      "name": "Justin Stelly"
+    },
+    "description": "Anatomica Films",
+    "url": "https://www.anatomicafilms.com"
+  },
+  {
     "code": "ANL",
     "description": "ANILLUSION"
   },
@@ -504,6 +529,11 @@
   {
     "code": "AOI",
     "description": "Aoi Studio Co., Ltd."
+  },
+  {
+    "code": "AP",
+    "description": "Aesthetica Post - Post Production Facility",
+    "url": "https://aestheticapost.com"
   },
   {
     "code": "APAT",
@@ -893,6 +923,16 @@
     "description": "BITSMITH MEDIA SERVICES"
   },
   {
+    "code": "BMSS",
+    "contact": {
+      "address": "4114 N Kedvale Ave, Unit 1W, Chicago, IL 60641, USA",
+      "email": "admin@bms.studio",
+      "name": "Luisa Bott"
+    },
+    "description": "Big Monster Studio",
+    "url": "https://bms.studio"
+  },
+  {
     "code": "BMV",
     "description": "BLUE MARBLE VIDEO"
   },
@@ -1245,6 +1285,16 @@
     },
     "description": "Conformity Post",
     "url": "https://sites.google.com/conformitypost.com/contact/home"
+  },
+  {
+    "code": "CFPS",
+    "contact": {
+      "address": "ZA Travu, 20240 Ventiseri, France",
+      "email": "contact@corsicafps.com",
+      "name": "Jean-Michel Martinetti"
+    },
+    "description": "Corsica FPS",
+    "url": "https://www.corsicafps.com"
   },
   {
     "code": "CFS",
@@ -1604,6 +1654,16 @@
     "description": "CINERIC, INC"
   },
   {
+    "code": "CNYM",
+    "contact": {
+      "address": "117-1 Yatsusawa, Uenohara-shi, Yamanashi 409-0133, Japan",
+      "email": "Matthew@cineyama.com",
+      "name": "Matthew Kelson"
+    },
+    "description": "CineYama GK",
+    "url": "https://cineyama.com/"
+  },
+  {
     "code": "CO",
     "description": "CINEMA OBSCURA"
   },
@@ -1713,6 +1773,16 @@
     "description": "CINERAMA"
   },
   {
+    "code": "CRAN",
+    "contact": {
+      "address": "48 Main Street, Chatham, NY 12037, USA",
+      "email": "gcross@crandelltheatre.org",
+      "name": "Gregory Cross"
+    },
+    "description": "Crandell Theatre",
+    "url": "https://www.crandelltheatre.org"
+  },
+  {
     "code": "CRD",
     "description": "Coordinate Group"
   },
@@ -1728,6 +1798,16 @@
     "code": "CRI",
     "description": "Criterion",
     "url": "https://www.criterion.com/"
+  },
+  {
+    "code": "CRID",
+    "contact": {
+      "address": "435 Merchant Walk Square, Suite 300-547, Charlottesville, VA 22902, USA",
+      "email": "info@criolladcp.com",
+      "name": "Stace Carter"
+    },
+    "description": "Criolla Digital Cinema",
+    "url": "https://criolladcp.com"
   },
   {
     "code": "CRL",
@@ -2180,12 +2260,31 @@
     "description": "Department of Post"
   },
   {
+    "code": "DEPF",
+    "contact": {
+      "address": "Bavariafilmplatz 3, 82031 Grünwald, Germany",
+      "email": "info@department-f.de",
+      "name": "Dario Möller"
+    },
+    "description": "Department F GmbH",
+    "url": "https://department-f.de"
+  },
+  {
     "code": "DEX",
     "description": "DEXTER THE EYE"
   },
   {
     "code": "DF",
     "description": "DIGITAL FACTORY (FRANCE)"
+  },
+  {
+    "code": "DFD",
+    "contact": {
+      "email": "ibplex@gmail.com",
+      "name": "Ian Ballantyne"
+    },
+    "description": "Digital Film Delivery",
+    "url": "https://sites.google.com/view/digital-film-delivery"
   },
   {
     "code": "DFF",
@@ -2515,6 +2614,16 @@
     "obsoletedBy": [
       "DLX"
     ]
+  },
+  {
+    "code": "DSRF",
+    "contact": {
+      "address": "12B Boulevard Solferino, 92500 Rueil Malmaison, France",
+      "email": "info@dcpsurf.fr",
+      "name": "Aleksandr Liakh"
+    },
+    "description": "DCPSurf",
+    "url": "https://dcpsurf.fr/"
   },
   {
     "code": "DSS",
@@ -3022,6 +3131,16 @@
     "description": "Eclair USA New York"
   },
   {
+    "code": "EUT",
+    "contact": {
+      "address": "Claudiastraße 8, 6020 Innsbruck, Austria",
+      "email": "office@eutopia.film",
+      "name": "Bernhard Holzhammer"
+    },
+    "description": "Eutopiafilm GmbH",
+    "url": "https://www.eutopia.film/"
+  },
+  {
     "code": "EUX",
     "description": "Eclair USA Los Angeles"
   },
@@ -3268,6 +3387,11 @@
     "description": "FILMBAND"
   },
   {
+    "code": "FLK",
+    "description": "Folklore",
+    "url": "https://folkloresound.com"
+  },
+  {
     "code": "FLM",
     "description": "FILMMORE"
   },
@@ -3393,6 +3517,11 @@
   {
     "code": "FRS",
     "description": "FRESTO POST – INDONESIA"
+  },
+  {
+    "code": "FRVR",
+    "description": "FrameRiver / Post Production",
+    "url": "https://frameriver.net"
   },
   {
     "code": "FS",
@@ -3775,6 +3904,16 @@
   {
     "code": "HBL",
     "description": "HOKUS BOGUS LTD"
+  },
+  {
+    "code": "HBNP",
+    "contact": {
+      "address": "3F, 12 World Cup buk-ro 54-gil, Mapo-gu, Seoul 03925, Republic of Korea",
+      "email": "supervisor@hubanpost.com",
+      "name": "Choi Seok Won"
+    },
+    "description": "Huban Post",
+    "url": "https://hubanpost.com/"
   },
   {
     "code": "HBO",
@@ -5514,6 +5653,15 @@
     "url": "https://mubi.com/"
   },
   {
+    "code": "MV",
+    "contact": {
+      "address": "3is Septemvriou 54, 104 33 Athens, Greece",
+      "email": "mazarakis@moviola.gr",
+      "name": "Mr. George Mazarakis"
+    },
+    "description": "MOVIOLA LAD"
+  },
+  {
     "code": "MVF",
     "description": "MOVIE FACTORY"
   },
@@ -5885,6 +6033,16 @@
     "url": "http://www.oldnew.de"
   },
   {
+    "code": "ONDA",
+    "contact": {
+      "address": "Rua Marechal Deodoro, 2413, Curitiba, PR 80040-120, Brazil",
+      "email": "contato@ondafinalizacao.com",
+      "name": "Lucas Kosinski da Silva"
+    },
+    "description": "Onda Finalização",
+    "url": "https://ondafinalizacao.com"
+  },
+  {
     "code": "ONE",
     "description": "DIGITONE ACOSTICS (MUMBAI)"
   },
@@ -6054,6 +6212,16 @@
     },
     "description": "POST CITY PICTURE & SOUND",
     "url": "https://www.postcityps.com"
+  },
+  {
+    "code": "PD",
+    "contact": {
+      "address": "1028 Deta Rd, Mississauga, ON L5E 2R5, Canada",
+      "email": "crystal@purpledogpost.com",
+      "name": "Crystal Reeves"
+    },
+    "description": "PurpleDOG Post Production",
+    "url": "https://www.purpledogpost.com"
   },
   {
     "code": "PDE",
@@ -6618,6 +6786,16 @@
     "description": "Rammara Ehf"
   },
   {
+    "code": "RANG",
+    "contact": {
+      "address": "A-501, Janakdeep Building, Andheri West, Mumbai, Maharashtra, India",
+      "email": "mahak@rangrig.co",
+      "name": "Mahak Gupta"
+    },
+    "description": "Rangrig",
+    "url": "https://www.instagram.com/rangrig.co/"
+  },
+  {
     "code": "RBC",
     "description": "RBC SRL"
   },
@@ -6843,6 +7021,16 @@
   {
     "code": "RPS",
     "description": "RESTART PRODUCTIONS"
+  },
+  {
+    "code": "RQM",
+    "contact": {
+      "address": "3900 W Alameda, Suite 600, Burbank, CA 91505, USA",
+      "email": "justin.miller@requiemcreative.com",
+      "name": "Justin Miller"
+    },
+    "description": "Requiem",
+    "url": "https://www.requiemcreative.com/"
   },
   {
     "code": "RR",
@@ -7693,6 +7881,11 @@
     "url": "https://talesuntold-agency.com/"
   },
   {
+    "code": "TAN",
+    "description": "Tanto Prod",
+    "url": "https://www.instagram.com/tantoprod/"
+  },
+  {
     "code": "TANT",
     "contact": {
       "address": "Rua Doutora Romilda Valentino 36, Aclimação, São Paulo SP 01529-040, Brazil",
@@ -7700,6 +7893,10 @@
       "name": "Eduardo Pires de Vasconcelos"
     },
     "description": "Tanto Produções",
+    "obsolete": true,
+    "obsoletedBy": [
+      "TAN"
+    ],
     "url": "https://www.instagram.com/tantoprod/"
   },
   {

@@ -4,6 +4,11 @@
     "description": "01_STUDIO P.I."
   },
   {
+    "code": "10LX",
+    "description": "10LUX Pictures",
+    "url": "https://www.10lux.pictures"
+  },
+  {
     "code": "110S",
     "description": "110th Street Films",
     "url": "https://110thstreet.com/"
@@ -98,6 +103,11 @@
     "code": "528",
     "description": "528 Evenings Media",
     "url": "https://528evenings.com/"
+  },
+  {
+    "code": "621",
+    "description": "AP621 Digital Authoring Solutions",
+    "url": "https://www.ap621.pl"
   },
   {
     "code": "83F",
@@ -452,6 +462,11 @@
     },
     "description": "Aalto Studios",
     "url": "https://studios.aalto.fi/"
+  },
+  {
+    "code": "ASTH",
+    "description": "Aesthetica Post - Post Production Studio",
+    "url": "https://aestheticapost.com"
   },
   {
     "code": "AT",
@@ -1343,7 +1358,13 @@
   },
   {
     "code": "DGWF",
-    "description": "Dogwolf, UK *No Registry request"
+    "contact": {
+      "address": "Ground Floor, Overseas House, 19-23 Ironmonger Row, London EC1V 3QN, United Kingdom",
+      "email": "asha@dogwoof.com",
+      "name": "Anna Godas"
+    },
+    "description": "Dogwoof, UK",
+    "url": "https://www.dogwoof.com/"
   },
   {
     "code": "DI",
@@ -2644,6 +2665,16 @@
     "url": "https://instagram.com/kapengmukha"
   },
   {
+    "code": "KTRA",
+    "contact": {
+      "address": "Building 11, Katara Cultural Village, Doha, Qatar",
+      "email": "tarek@katarastudios.com",
+      "name": "Tarek Alward"
+    },
+    "description": "Katara Studios",
+    "url": "https://katarastudios.com"
+  },
+  {
     "code": "KTT",
     "description": "Kill The Tape",
     "url": "https://www.killthetape.com/"
@@ -3648,6 +3679,11 @@
     "code": "PREN",
     "description": "Precision Entertainment",
     "url": "https://www.precisionentertainment.net"
+  },
+  {
+    "code": "PRF",
+    "description": "Press Record Films",
+    "url": "https://www.pressrecord.co.uk/"
   },
   {
     "code": "PRIN",
@@ -4839,6 +4875,16 @@
     "code": "VVS",
     "description": "VVS Films",
     "url": "https://vvsfilms.com/"
+  },
+  {
+    "code": "VWS",
+    "contact": {
+      "address": "Gutenbergstrasse 10a, 3011 Bern, Switzerland",
+      "email": "info@videowerkstatt.ch",
+      "name": "Rebecca Siegfried"
+    },
+    "description": "Videowerkstatt GmbH",
+    "url": "https://videowerkstatt.ch"
   },
   {
     "code": "WAG",
